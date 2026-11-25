@@ -1,7 +1,7 @@
 {
   "basis": "standard_api_equivalent",
   "provider": "openai",
-  "verified_at": "2026-11-17",
+  "verified_at": "2026-11-25",
   "source": "https://models.dev/api.json",
   "models": {
     "gpt-5.4": {
@@ -135,6 +135,19 @@
         "threshold": 272000
       }
     },
+    "gpt-6-astra-healthcare": {
+      "input": "10",
+      "cached_input": "1",
+      "cache_write": null,
+      "output": "50",
+      "long_context": {
+        "input": "20",
+        "cached_input": "2",
+        "cache_write": null,
+        "output": "75",
+        "threshold": 272000
+      }
+    },
     "gpt-6-luna": {
       "input": "0.1",
       "cached_input": "0.01",
@@ -174,6 +187,19 @@
         "threshold": 272000
       }
     },
+    "gpt-6.1-sol-healthcare": {
+      "input": "2",
+      "cached_input": "0.1",
+      "cache_write": null,
+      "output": "10",
+      "long_context": {
+        "input": "4",
+        "cached_input": "0.2",
+        "cache_write": null,
+        "output": "15",
+        "threshold": 272000
+      }
+    },
     "gpt-6.1-terra": {
       "input": "1",
       "cached_input": "0.05",
@@ -200,7 +226,33 @@
         "threshold": 272000
       }
     },
+    "gpt-6.2-astra-healthcare": {
+      "input": "8",
+      "cached_input": "0.4",
+      "cache_write": "10",
+      "output": "40",
+      "long_context": {
+        "input": "16",
+        "cached_input": "0.8",
+        "cache_write": "20",
+        "output": "60",
+        "threshold": 272000
+      }
+    },
     "gpt-6.2-sol": {
+      "input": "2",
+      "cached_input": "0.1",
+      "cache_write": "2.5",
+      "output": "10",
+      "long_context": {
+        "input": "4",
+        "cached_input": "0.2",
+        "cache_write": "5",
+        "output": "15",
+        "threshold": 272000
+      }
+    },
+    "gpt-6.2-sol-healthcare": {
       "input": "2",
       "cached_input": "0.1",
       "cache_write": "2.5",
