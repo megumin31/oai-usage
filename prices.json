@@ -1,7 +1,7 @@
 {
   "basis": "standard_api_equivalent",
   "provider": "openai",
-  "verified_at": "2026-11-25",
+  "verified_at": "2026-12-01",
   "source": "https://models.dev/api.json",
   "models": {
     "gpt-5.4": {
@@ -71,15 +71,15 @@
       }
     },
     "gpt-5.6": {
-      "input": "4",
-      "cached_input": "0.4",
-      "cache_write": "5",
-      "output": "20",
+      "input": "5",
+      "cached_input": "0.5",
+      "cache_write": "6.25",
+      "output": "30",
       "long_context": {
-        "input": "8",
-        "cached_input": "0.8",
-        "cache_write": "10",
-        "output": "30",
+        "input": "10",
+        "cached_input": "1",
+        "cache_write": "12.5",
+        "output": "45",
         "threshold": 272000
       }
     },
@@ -97,15 +97,15 @@
       }
     },
     "gpt-5.6-sol": {
-      "input": "4",
-      "cached_input": "0.4",
-      "cache_write": "5",
-      "output": "20",
+      "input": "5",
+      "cached_input": "0.5",
+      "cache_write": "6.25",
+      "output": "30",
       "long_context": {
-        "input": "8",
-        "cached_input": "0.8",
-        "cache_write": "10",
-        "output": "30",
+        "input": "10",
+        "cached_input": "1",
+        "cache_write": "12.5",
+        "output": "45",
         "threshold": 272000
       }
     },
